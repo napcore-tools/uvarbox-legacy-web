@@ -1,20 +1,30 @@
 # Files still wanted
 
 Files that pages of the mirror reference but that are missing or broken,
-ordered by how visible they are on the site. None of them has a usable copy
+ordered by how much they would improve the site. The page stylesheets come
+first: each one restores the layout of a whole page. None of them has a usable copy
 in the Wayback Machine. Likely sources: a backup of the Combell hosting
 account, or the project partners for documents and presentations.
 
 For images any size is useful. The original upload (without the `-WxH`
 suffix) is best; the size listed is the one the page uses.
 
-## 1. Truncated PDF
+## 1. Page stylesheets
 
-Only one capture exists, cut off at 1 MiB, so it does not open.
+Elementor's per-page layout CSS. Without it a page keeps its content but loses
+spacing, columns and backgrounds.
 
-| File | Linked from |
+| File | Page |
 |---|---|
-| `/wp-content/uploads/2022/10/UMD_22_Lucy_Sadler_ReVeAL-UVARBox-sections.pdf` | `/uvarbox-at-umd/` |
+| `/wp-content/uploads/elementor/css/post-32.css` | `/countrycoaches/` |
+| `/wp-content/uploads/elementor/css/post-701.css` | `/1st-workshop/` |
+| `/wp-content/uploads/elementor/css/post-796.css` | `/uvar-survey/` |
+| `/wp-content/uploads/elementor/css/post-1044.css` | `/cities/` |
+| `/wp-content/uploads/elementor/css/post-1515.css` | `/uvar-box-workshop-2/` |
+| `/wp-content/uploads/elementor/css/post-1582.css` | `/project-library-its-world-congress/` |
+| `/wp-content/uploads/elementor/css/post-1727.css` | `/uvar-exchange-project-partners/` |
+| `/wp-content/uploads/elementor/css/post-1327.css` | `/internal-library/` (password-protected page, low priority) |
+| `/wp-content/uploads/elementor/css/post-1522.css` | `/test_page_emw/` (test page, low priority) |
 
 ## 2. Background images
 
@@ -56,24 +66,7 @@ home page hero shows an empty gradient without them.
 | `/wp-content/uploads/2021/03/11-EMW-Cyclist-Female-with-Baby.png` | `/test_page_emw/` (test page, low priority) |
 | `/wp-content/uploads/2021/03/MA_Label.jpg` | `/test_page_emw/` (test page, low priority) |
 
-## 4. Page stylesheets
-
-Elementor's per-page layout CSS. Without it a page keeps its content but loses
-spacing, columns and backgrounds.
-
-| File | Page |
-|---|---|
-| `/wp-content/uploads/elementor/css/post-32.css` | `/countrycoaches/` |
-| `/wp-content/uploads/elementor/css/post-701.css` | `/1st-workshop/` |
-| `/wp-content/uploads/elementor/css/post-796.css` | `/uvar-survey/` |
-| `/wp-content/uploads/elementor/css/post-1044.css` | `/cities/` |
-| `/wp-content/uploads/elementor/css/post-1515.css` | `/uvar-box-workshop-2/` |
-| `/wp-content/uploads/elementor/css/post-1582.css` | `/project-library-its-world-congress/` |
-| `/wp-content/uploads/elementor/css/post-1727.css` | `/uvar-exchange-project-partners/` |
-| `/wp-content/uploads/elementor/css/post-1327.css` | `/internal-library/` (password-protected page, low priority) |
-| `/wp-content/uploads/elementor/css/post-1522.css` | `/test_page_emw/` (test page, low priority) |
-
-## 5. Downloadable attachments
+## 4. Downloadable attachments
 
 | File | Linked from |
 |---|---|
@@ -97,5 +90,7 @@ spacing, columns and backgrounds.
 - `2022/04/ITS_Armis-300x178.png` on `/project-partners/`: replaced by the
   surviving ARMIS logo `2022/01/Armis-Copy.png`, which the UVAR Exchange
   partner pages use. The original is still welcome if it turns up.
+- `2022/10/UMD_22_Lucy_Sadler_ReVeAL-UVARBox-sections.pdf`: the complete
+  file came from Common Crawl (see README, step 10).
 - The seven country coaches photos on `/countrycoaches/`: supplied by hand
   at about 810px wide (the page asks for 1024px).

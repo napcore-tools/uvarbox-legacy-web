@@ -97,11 +97,15 @@ Each page is the **latest** archived capture (most from 2024–2026).
    incremental save appended after the original `%%EOF`; it was cut at byte
    3,187,805, the length in its linearization header, which gives the file
    as published. Its first 1 MiB matches the truncated Wayback capture.
+10. The last truncated PDF,
+    `2022/10/UMD_22_Lucy_Sadler_ReVeAL-UVARBox-sections.pdf`, was taken from
+    Common Crawl (crawl `CC-MAIN-2026-43`, captured 2026-10-07). It has the
+    length the server sent (1,582,455 bytes), ends with `%%EOF`, and its
+    first 1 MiB matches the truncated Wayback capture.
 
 ## Known gaps
 
-Missing and broken files (images, page stylesheets, attachments, the one
-truncated PDF) are tracked in [`wanted.md`](wanted.md), with the pages that
+Missing and broken files (images, page stylesheets, attachments) are tracked in [`wanted.md`](wanted.md), with the pages that
 use them and what has been handled since. Keep that list current instead of
 repeating it here.
 
