@@ -44,7 +44,7 @@ python3 -I scripts/build_pages.py site _site --base-url https://napcore-tools.gi
 
 | Path | What |
 |---|---|
-| `site/` | The mirror: 85 pages, 67 PDFs, 331 images (685 files, ~196 MB) |
+| `site/` | The mirror: pages, PDFs, images and theme/plugin assets |
 | `site-raw/` | Same, before `<img>` references were cleaned (see below) |
 | `scripts/` | Tools used to build the mirror, and `build_pages.py` for GitHub Pages |
 | `vendor-pkgs/` | Official wordpress.org packages used to restore plugin assets |
@@ -98,30 +98,16 @@ Each page is the **latest** archived capture (most from 2024–2026).
    3,187,805, the length in its linearization header, which gives the file
    as published. Its first 1 MiB matches the truncated Wayback capture.
 
-## Known gaps (never archived)
+## Known gaps
 
-- **22 images**, including the homepage hero photo (gradient overlay shows
-  without it) and several stock/event photos — see `lost-images.txt`, which
-  lists 29: the seven country coaches photos on `/countrycoaches/` were later
-  supplied by hand (about 810px wide, the page asks for 1024px).
-- **7 attachments**: PPTX/DOCX presentations and agendas.
-- **1 truncated PDF**:
-  `2022/10/UMD_22_Lucy_Sadler_ReVeAL-UVARBox-sections.pdf` exists only as one
-  capture cut off at 1 MiB, so it does not open. The other 66 PDFs are
-  complete.
-- **Elementor layout CSS for 9 posts**
-  (`post-32/701/796/1044/1327/1515/1522/1582/1727.css`): pages
-  `countrycoaches`, `1st-workshop`, `uvar-survey`, `cities`,
-  `internal-library`, `uvar-box-workshop-2`, `test_page_emw`,
-  `project-library-its-world-congress` and `uvar-exchange-project-partners`
-  keep their content but lose some styling (spacing, background images).
-- Per-category RSS feeds.
-- `/uvarexchange/` (the homepage "UVAR Exchange" button) was a 301 redirect
-  that WordPress guessed to `/uvarexchange_cities_workshop/`. The Pages build
-  adds a redirect page to `/uvar-exchange/` instead, the project page the
-  button means.
-- Dynamic features (contact forms, search, comments) don't work in a static copy.
+Missing and broken files (images, page stylesheets, attachments, the one
+truncated PDF) are tracked in [`wanted.md`](wanted.md), with the pages that
+use them and what has been handled since. Keep that list current instead of
+repeating it here.
+
+Beyond missing files, per-category RSS feeds were never archived, and dynamic
+features (contact forms, search, comments) don't work in a static copy.
 
 A complete original (files + database) may still exist at Combell while the
-hosting account is suspended — worth requesting a backup if the account can be
-claimed.
+hosting account is suspended; it is worth requesting a backup if the account
+can be claimed.
