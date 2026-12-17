@@ -71,12 +71,7 @@ home page hero shows an empty gradient without them.
 | File | Linked from |
 |---|---|
 | `/wp-content/uploads/2020/12/1-ARMIS_UVARBox_presentation.pptx` | `/1st-workshop/` |
-| `/wp-content/uploads/2020/12/3-Amsterdam_UVARbox.pptx` | `/1st-workshop/` |
 | `/wp-content/uploads/2020/12/7_NAP.pptx` | `/1st-workshop/` |
-| `/wp-content/uploads/2021/09/UVAR-Box_Workshop3_Agenda_new.docx` | `/3rd-uvarbox-workshop/` |
-| `/wp-content/uploads/2021/09/UVARbox-Workshop3-NL-and-BE-slides-v2.pptx` | `/uvar-box-workshop-3-summary/` |
-| `/wp-content/uploads/2021/10/Status-update_EC-Stand-13102021.pptx` | `/uvarbox-ec-its/` |
-| `/wp-content/uploads/2021/10/UvarBox-update_CF-20102021_PedroBarradas.pptx` | `/uvars-civitas-2021/` |
 
 ## Already handled, not needed
 
@@ -94,3 +89,9 @@ home page hero shows an empty gradient without them.
   file came from Common Crawl (see README, step 10).
 - The seven country coaches photos on `/countrycoaches/`: supplied by hand
   at about 810px wide (the page asks for 1024px).
+- `2020/12/3-Amsterdam_UVARbox.pptx`,
+  `2021/09/UVAR-Box_Workshop3_Agenda_new.docx`,
+  `2021/09/UVARbox-Workshop3-NL-and-BE-slides-v2.pptx`,
+  `2021/10/Status-update_EC-Stand-13102021.pptx` and
+  `2021/10/UvarBox-update_CF-20102021_PedroBarradas.pptx`: replaced by PDF
+  exports, which the pages now link to (see README, step 11).

@@ -102,6 +102,14 @@ Each page is the **latest** archived capture (most from 2024–2026).
     Common Crawl (crawl `CC-MAIN-2026-43`, captured 2026-10-07). It has the
     length the server sent (1,582,455 bytes), ends with `%%EOF`, and its
     first 1 MiB matches the truncated Wayback capture.
+11. Five Office attachments that were never archived were supplied by hand as
+    PDF exports made on 2026-12-07: the Amsterdam slides on `/1st-workshop/`,
+    the agenda on `/3rd-uvarbox-workshop/`, the Belgium and Netherlands slides
+    on `/uvar-box-workshop-3-summary/`, and the presentations on
+    `/uvarbox-ec-its/` and `/uvars-civitas-2021/`. They keep the original file
+    names with a `.pdf` extension, and the page links were changed to match.
+    The Belgium and Netherlands file was supplied without the `-v2` of the
+    original link, so it may be a different revision.
 
 ## Known gaps
 
